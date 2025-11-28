@@ -1,0 +1,6 @@
+env: "local"
+
+telegram:
+  bot_token: "${TELEGRAM_BOT_TOKEN}"
+  sticker:
+    file_id: "CAACAgIAAxkBAAMHaSjL5QUBnuHrOo-waoSe_FLdVxwAAg2LAAK5nMlL4I2f_oiq6vE2BA"
